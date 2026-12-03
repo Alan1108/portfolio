@@ -182,6 +182,14 @@
     "subtitle": "$ ls -la projects/",
     "items": [
       {
+        "title": "> 24_Commits/",
+        "description": "An advent calendar for engineers: from December 1 to 24, a new challenge on code, git, testing, design or systems unlocks every midnight, solvable in any language. You're the new hire at North Pole Inc., an elf startup, and every challenge you solve turns foil in a collectible card album with rarities, streaks and unlockable titles. Bilingual (ES/EN), with dynamic share images.",
+        "image": "/24commits.jpg",
+        "tech": ["Astro", "TypeScript", "GSAP", "Vercel OG"],
+        "liveUrl": "https://adviento.aibm.dev",
+        "codeUrl": ""
+      },
+      {
         "title": "> Notara/",
         "description": "The app I'm building right now. A voice-first note-taking app for iPhone and Android: tap one button and Notara turns classes, meetings and ideas into clear notes, summaries and study material. Transcription runs on-device, even offline, with AI summaries, cross-device sync and Class, Meeting and Personal modes.",
         "image": "/notara.jpg",
@@ -209,14 +217,6 @@
         ],
         "liveUrl": "https://salva-o-condena.vercel.app/",
         "codeUrl": ""
-      },
-      {
-        "title": "> Stock_App/",
-        "description": "",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        "tech": ["React"],
-        "liveUrl": "#",
-        "codeUrl": "https://github.com/Alan1108/finnhub-api-demo"
       }
     ]
   },
