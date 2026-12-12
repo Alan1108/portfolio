@@ -183,7 +183,7 @@
         "title": "> Notara/",
         "description": "La app que estoy construyendo ahora mismo. Una app de notas por voz para iPhone y Android: tocas un botón y Notara convierte tus clases, reuniones e ideas en notas claras, resúmenes y material de estudio. La transcripción ocurre en el teléfono, incluso sin conexión, con resúmenes con IA, sincronización entre dispositivos y modos Clase, Reunión y Personal.",
         "image": "/notara.jpg",
-        "tech": ["React Native", "TypeScript", "Supabase", "Gemini", "RevenueCat"],
+        "tech": ["Flutter", "Dart", "Supabase", "Gemini", "RevenueCat"],
         "liveUrl": "https://notaraapp.com",
         "codeUrl": ""
       },

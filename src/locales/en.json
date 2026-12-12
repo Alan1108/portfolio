@@ -185,7 +185,7 @@
         "title": "> Notara/",
         "description": "The app I'm building right now. A voice-first note-taking app for iPhone and Android: tap one button and Notara turns classes, meetings and ideas into clear notes, summaries and study material. Transcription runs on-device, even offline, with AI summaries, cross-device sync and Class, Meeting and Personal modes.",
         "image": "/notara.jpg",
-        "tech": ["React Native", "TypeScript", "Supabase", "Gemini", "RevenueCat"],
+        "tech": ["Flutter", "Dart", "Supabase", "Gemini", "RevenueCat"],
         "liveUrl": "https://notaraapp.com",
         "codeUrl": ""
       },
