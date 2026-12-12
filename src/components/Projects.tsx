@@ -26,15 +26,17 @@ export function Projects() {
                 ))}
               </div>
               <div className="project-links">
-                <a
-                  href={project.liveUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="project-link project-link--live"
-                >
-                  <ExternalLink size={18} />
-                  {data.ui.projects.viewLive}
-                </a>
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project-link project-link--live"
+                  >
+                    <ExternalLink size={18} />
+                    {data.ui.projects.viewLive}
+                  </a>
+                )}
                 {project.codeUrl && (
                   <a
                     href={project.codeUrl}

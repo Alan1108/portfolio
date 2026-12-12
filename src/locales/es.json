@@ -180,19 +180,27 @@
     "subtitle": "$ ls -la proyectos/",
     "items": [
       {
-        "title": "> 24_Commits/",
-        "description": "Un calendario de adviento para ingenieros: del 1 al 24 de diciembre, cada medianoche se abre un reto de código, git, testing, diseño o sistemas que puedes resolver en cualquier lenguaje. Eres la nueva contratación de Polo Norte Inc., una startup de elfos, y cada reto resuelto se vuelve foil en un álbum de cartas coleccionables con rarezas, rachas y títulos desbloqueables. Bilingüe (ES/EN), con imágenes para compartir generadas dinámicamente.",
-        "image": "/24commits.jpg",
-        "tech": ["Astro", "TypeScript", "GSAP", "Vercel OG"],
-        "liveUrl": "https://adviento.aibm.dev",
-        "codeUrl": ""
-      },
-      {
         "title": "> Notara/",
         "description": "La app que estoy construyendo ahora mismo. Una app de notas por voz para iPhone y Android: tocas un botón y Notara convierte tus clases, reuniones e ideas en notas claras, resúmenes y material de estudio. La transcripción ocurre en el teléfono, incluso sin conexión, con resúmenes con IA, sincronización entre dispositivos y modos Clase, Reunión y Personal.",
         "image": "/notara.jpg",
         "tech": ["React Native", "TypeScript", "Supabase", "Gemini", "RevenueCat"],
         "liveUrl": "https://notaraapp.com",
+        "codeUrl": ""
+      },
+      {
+        "title": "> Audio_Controller/",
+        "description": "Una utilidad de audio para la barra de menús de macOS, escrita en Rust con AppKit nativo. Cambia dispositivos de salida y entrada desde una lista en vivo, controla el volumen y el silencio del sistema, y ajusta el volumen por app de 0 a 150% con process taps de Core Audio. Incluye controles multimedia, atajos globales y un refuerzo en llamadas que sube el volumen de las demás apps mientras hablas.",
+        "image": "/audio-controller.png",
+        "tech": ["Rust", "AppKit", "Core Audio", "macOS"],
+        "liveUrl": "",
+        "codeUrl": "https://github.com/Alan1108/audio-controller-mac"
+      },
+      {
+        "title": "> 24_Commits/",
+        "description": "Un calendario de adviento para ingenieros: del 1 al 24 de diciembre, cada medianoche se abre un reto de código, git, testing, diseño o sistemas que puedes resolver en cualquier lenguaje. Eres la nueva contratación de Polo Norte Inc., una startup de elfos, y cada reto resuelto se vuelve foil en un álbum de cartas coleccionables con rarezas, rachas y títulos desbloqueables. Bilingüe (ES/EN), con imágenes para compartir generadas dinámicamente.",
+        "image": "/24commits.jpg",
+        "tech": ["Astro", "TypeScript", "GSAP", "Vercel OG"],
+        "liveUrl": "https://adviento.aibm.dev",
         "codeUrl": ""
       },
       {

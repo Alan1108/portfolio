@@ -182,19 +182,27 @@
     "subtitle": "$ ls -la projects/",
     "items": [
       {
-        "title": "> 24_Commits/",
-        "description": "An advent calendar for engineers: from December 1 to 24, a new challenge on code, git, testing, design or systems unlocks every midnight, solvable in any language. You're the new hire at North Pole Inc., an elf startup, and every challenge you solve turns foil in a collectible card album with rarities, streaks and unlockable titles. Bilingual (ES/EN), with dynamic share images.",
-        "image": "/24commits.jpg",
-        "tech": ["Astro", "TypeScript", "GSAP", "Vercel OG"],
-        "liveUrl": "https://adviento.aibm.dev",
-        "codeUrl": ""
-      },
-      {
         "title": "> Notara/",
         "description": "The app I'm building right now. A voice-first note-taking app for iPhone and Android: tap one button and Notara turns classes, meetings and ideas into clear notes, summaries and study material. Transcription runs on-device, even offline, with AI summaries, cross-device sync and Class, Meeting and Personal modes.",
         "image": "/notara.jpg",
         "tech": ["React Native", "TypeScript", "Supabase", "Gemini", "RevenueCat"],
         "liveUrl": "https://notaraapp.com",
+        "codeUrl": ""
+      },
+      {
+        "title": "> Audio_Controller/",
+        "description": "A menu bar audio utility for macOS, written in Rust with native AppKit. Switch output and input devices from a live list, control system volume and mute, and set per-app volume from 0 to 150% using Core Audio process taps. It also has media controls, global hotkeys, and a call boost that raises other apps while you're on a call.",
+        "image": "/audio-controller.png",
+        "tech": ["Rust", "AppKit", "Core Audio", "macOS"],
+        "liveUrl": "",
+        "codeUrl": "https://github.com/Alan1108/audio-controller-mac"
+      },
+      {
+        "title": "> 24_Commits/",
+        "description": "An advent calendar for engineers: from December 1 to 24, a new challenge on code, git, testing, design or systems unlocks every midnight, solvable in any language. You're the new hire at North Pole Inc., an elf startup, and every challenge you solve turns foil in a collectible card album with rarities, streaks and unlockable titles. Bilingual (ES/EN), with dynamic share images.",
+        "image": "/24commits.jpg",
+        "tech": ["Astro", "TypeScript", "GSAP", "Vercel OG"],
+        "liveUrl": "https://adviento.aibm.dev",
         "codeUrl": ""
       },
       {
