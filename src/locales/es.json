@@ -188,6 +188,14 @@
         "codeUrl": ""
       },
       {
+        "title": "> Not_At_Home/",
+        "description": "Un pasaporte de viajes que llevas en tu iPhone, disponible en el App Store. Abre la cubierta de cuero, pasa páginas que se doblan como las de un libro real y sella cada país que has visitado; luego gira un globo 3D y mira cómo se ilumina tu mundo. Registra cada viaje con calificación, etiquetas, notas y fotos, y comparte tus sellos como tarjetas. Sin cuenta, sin anuncios y funciona sin conexión. Disponible en inglés y español.",
+        "image": "/not-at-home.jpg",
+        "tech": ["Flutter", "Dart", "Shorebird"],
+        "liveUrl": "https://apps.apple.com/app/id6849934158",
+        "codeUrl": ""
+      },
+      {
         "title": "> Audio_Controller/",
         "description": "Una utilidad de audio para la barra de menús de macOS, escrita en Rust con AppKit nativo. Cambia dispositivos de salida y entrada desde una lista en vivo, controla el volumen y el silencio del sistema, y ajusta el volumen por app de 0 a 150% con process taps de Core Audio. Incluye controles multimedia, atajos globales y un refuerzo en llamadas que sube el volumen de las demás apps mientras hablas.",
         "image": "/audio-controller.png",
