@@ -1,3 +1,4 @@
+import { Window } from './Window';
 import { useState } from 'react';
 import emailjs from '@emailjs/browser';
 import { useTranslation } from '../context/LanguageContext';
@@ -50,9 +51,9 @@ export function Contact() {
     <section id="contact" className="contact">
       <div className="contact-header">
         <h2 className="section-title">{data.contact.title}</h2>
-        <span className="section-subtitle">{data.contact.subtitle}</span>
       </div>
-      <form className="contact-content" onSubmit={handleSubmit}>
+      <Window title={data.contact.subtitle}>
+      <form className="contact-content window-body" onSubmit={handleSubmit}>
         <div className="form-container">
           <div className="form-field">
             <label className="form-label">// name</label>
@@ -121,6 +122,7 @@ export function Contact() {
           </button>
         </div>
       </form>
+      </Window>
     </section>
   );
 }

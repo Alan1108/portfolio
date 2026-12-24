@@ -6,10 +6,9 @@
     "greeting": "// Hello There!",
     "titlePrefix": "$ whoami",
     "description": "Senior Fullstack Developer | Building modern web applications with React, TypeScript, and cutting-edge tech.",
-    "photo": "/profile.jpg",
+    "photo": "/profile-sticker.png",
     "email": "alan.ibm1108@gmail.com",
-    "footerTagline": "Senior Fullstack Developer crafting exceptional digital experiences with modern technologies.",
-    "copyright": "\u00a9 2024 alan_bermudez | all_rights_reserved"
+    "copyright": "alan_bermudez | all_rights_reserved"
   },
 
   "navigation": {
@@ -52,13 +51,8 @@
     "title": "// about_me",
     "paragraphs": [
       "I build web and mobile products that ship and stay in production.",
-      "Fullstack Developer with 6+ years across the full delivery cycle: cross-platform mobile apps with React Native & Expo, modern web with React & Next.js, and backend APIs with Node.js & NestJS, all in TypeScript, backed by PostgreSQL and deployed on AWS.",
-      "What I've been working on lately:",
-      "• Leading multiple products as Tech Lead at Bolt: React Native apps and NestJS APIs in production, PostgreSQL data modeling, and clearing performance bottlenecks.",
-      "• At ioet: hardening authorization and RBAC on a high-traffic app (Warby Parker), and leading an end-to-end UI renovation in React/Next.js (Cynch.ai).",
-      "• Automating cloud deployments on AWS with Terraform, Ansible, and GitHub Actions.",
-      "I care about clean code, solid architecture, and agile teamwork, and I use AI tooling (Claude Code) to ship faster without trading away quality.",
-      "Beyond the code, I'm the Founder & Lead of Google Developer Group (GDG) Quito, where I organize technical talks and mentor junior engineers."
+      "Fullstack Developer with 6+ years in React, React Native, Node.js/NestJS and AWS, all in TypeScript. Currently Tech Lead at Bolt.",
+      "Founder & Lead of GDG Quito, where I organize tech talks and mentor junior engineers."
     ],
     "stats": [
       { "number": "6", "label": "++ years", "color": "green" },
@@ -248,6 +242,13 @@
         "color": "green"
       },
       {
+        "degree": "> gcp_associate_cloud_engineer/",
+        "school": "@ Google Cloud",
+        "year": "[2026]",
+        "icon": "Award",
+        "color": "teal"
+      },
+      {
         "degree": "> gcp_cloud_fundamentals/",
         "school": "@ Google",
         "year": "[2024]",
@@ -365,25 +366,6 @@
     "resetButton": "$ reset --all"
   },
 
-  "footer": {
-    "quickLinks": [
-      { "label": "> About", "href": "/about" },
-      { "label": "> Projects", "href": "/projects" },
-      { "label": "> Skills", "href": "/skills" },
-      { "label": "> Education", "href": "/education" },
-      { "label": "> Experience", "href": "/experience" },
-      { "label": "> Talks", "href": "/talks" },
-      { "label": "> Contact", "href": "/contact" }
-    ],
-    "connectLinks": [
-      { "label": "> GitHub", "href": "https://github.com/Alan1108" },
-      { "label": "> LinkedIn", "href": "https://linkedin.com/in/alanibm" },
-      { "label": "> Medium", "href": "https://medium.com/@alan.ibm" },
-      { "label": "> Instagram", "href": "https://instagram.com/aibm.dev" },
-      { "label": "> Email", "href": "mailto:alan.ibm1108@gmail.com" }
-    ]
-  },
-
   "ui": {
     "nav": {
       "openMenu": "Open menu",
@@ -392,10 +374,6 @@
     "projects": {
       "viewLive": "View Live",
       "viewCode": "View Code"
-    },
-    "footer": {
-      "quickLinksTitle": "Quick Links",
-      "connectTitle": "Connect"
     },
     "talks": {
       "viewTalk": "> view_talk"

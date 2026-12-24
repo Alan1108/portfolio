@@ -1,3 +1,4 @@
+import { Window } from './Window';
 import { ExternalLink, Github } from 'lucide-react';
 import { useTranslation } from '../context/LanguageContext';
 
@@ -11,12 +12,12 @@ export function Projects() {
       </div>
       <div className="project-grid">
         {data.projects.items.map((project) => (
-          <div key={project.title} className="project-card">
+          <Window key={project.title} title={project.title} className="project-window">
+          <div className="project-card window-body">
             <div className="project-image">
               <img src={project.image} alt={`${project.title} - ${project.description || 'Project screenshot'}`} loading="lazy" />
             </div>
             <div className="project-content">
-              <h3 className="project-title">{project.title}</h3>
               <p className="project-desc">{project.description}</p>
               <div className="project-tech">
                 {project.tech.map((t) => (
@@ -51,6 +52,7 @@ export function Projects() {
               </div>
             </div>
           </div>
+          </Window>
         ))}
       </div>
     </section>

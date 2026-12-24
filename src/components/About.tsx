@@ -1,3 +1,4 @@
+import { Window } from './Window';
 import { useTranslation } from '../context/LanguageContext';
 
 export function About() {
@@ -8,23 +9,25 @@ export function About() {
         <h2 className="section-title">{data.about.title}</h2>
       </div>
       <div className="about-content">
-        <div className="about-text">
-          {data.about.paragraphs.map((text, i) => (
-            <p key={i} className="about-paragraph">
-              {text}
-            </p>
-          ))}
-        </div>
-        <div className="about-stats">
-          {data.about.stats.map((stat) => (
-            <div key={stat.label} className={`stat-card stat-card--${stat.color}`}>
-              <span className="stat-number">{stat.number}</span>
-              <span className={`stat-label stat-label--${stat.color}`}>
-                {stat.label}
-              </span>
-            </div>
-          ))}
-        </div>
+        <Window title="about.md" className="about-window">
+          <div className="about-text window-body">
+            {data.about.paragraphs.map((text, i) => (
+              <p key={i} className="about-paragraph">
+                {text}
+              </p>
+            ))}
+          </div>
+        </Window>
+        <Window title="stats.json" className="about-stats">
+          <ul className="stat-list window-body">
+            {data.about.stats.map((stat) => (
+              <li key={stat.label} className="stat-row">
+                <span className="stat-number">{stat.number}</span>
+                <span className="stat-label">{stat.label}</span>
+              </li>
+            ))}
+          </ul>
+        </Window>
       </div>
     </section>
   );

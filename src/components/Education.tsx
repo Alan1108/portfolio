@@ -1,3 +1,4 @@
+import { Window } from './Window';
 import { LucideIcon } from './LucideIcon';
 import { useTranslation } from '../context/LanguageContext';
 
@@ -10,18 +11,14 @@ export function Education() {
       </div>
       <div className="edu-list">
         {data.education.items.map((edu) => (
-          <div key={edu.degree} className="edu-card">
-            <div className={`edu-icon edu-icon--${edu.color}`}>
-              <LucideIcon name={edu.icon} size={24} />
-            </div>
-            <div className="edu-content">
-              <span className="edu-degree">{edu.degree}</span>
-              <span className={`edu-school edu-school--${edu.color}`}>
-                {edu.school}
+          <Window key={edu.degree} title={edu.school} meta={edu.year}>
+            <div className="edu-body window-body">
+              <span className="edu-icon">
+                <LucideIcon name={edu.icon} size={24} />
               </span>
-              <span className="edu-year">{edu.year}</span>
+              <span className="edu-degree">{edu.degree}</span>
             </div>
-          </div>
+          </Window>
         ))}
       </div>
     </section>

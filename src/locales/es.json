@@ -6,10 +6,9 @@
     "greeting": "// Hello There!",
     "titlePrefix": "$ whoami",
     "description": "Desarrollador Fullstack | Construyendo aplicaciones web modernas con React, TypeScript y tecnologia de vanguardia.",
-    "photo": "/profile.jpg",
+    "photo": "/profile-sticker.png",
     "email": "alan.ibm1108@gmail.com",
-    "footerTagline": "Desarrollador Fullstack Senior creando experiencias digitales excepcionales con tecnologias modernas.",
-    "copyright": "\u00a9 2024 alan_bermudez | all_rights_reserved"
+    "copyright": "alan_bermudez | all_rights_reserved"
   },
 
   "navigation": {
@@ -43,20 +42,17 @@
   "socialLinks": {
     "github": "https://github.com/Alan1108",
     "linkedin": "https://linkedin.com/in/alanibm",
-    "email": "mailto:alan.ibm1108@gmail.com"
+    "email": "mailto:alan.ibm1108@gmail.com",
+    "medium": "https://medium.com/@alan.ibm",
+    "instagram": "https://instagram.com/aibm.dev"
   },
 
   "about": {
     "title": "// sobre_mi",
     "paragraphs": [
       "Construyo productos web y móviles que se lanzan y se mantienen en producción.",
-      "Desarrollador Fullstack con más de 6 años de experiencia en todo el ciclo de entrega: apps móviles multiplataforma con React Native y Expo, web moderna con React y Next.js, y APIs backend con Node.js y NestJS, todo en TypeScript, respaldado por PostgreSQL y desplegado en AWS.",
-      "En lo que he estado trabajando últimamente:",
-      "• Liderando varios productos como Tech Lead en Bolt: apps en React Native y APIs en NestJS en producción, modelado de datos en PostgreSQL y resolución de cuellos de botella de rendimiento.",
-      "• En ioet: fortaleciendo la autorización y el RBAC de una aplicación de alto tráfico (Warby Parker), y liderando una renovación de UI de extremo a extremo en React/Next.js (Cynch.ai).",
-      "• Automatizando despliegues en la nube sobre AWS con Terraform, Ansible y GitHub Actions.",
-      "Me importan el código limpio, la arquitectura sólida y el trabajo en equipo ágil, y uso herramientas de IA (Claude Code) para entregar más rápido sin sacrificar calidad.",
-      "Más allá del código, soy Fundador y Líder del Google Developer Group (GDG) Quito, donde organizo charlas técnicas y mentoreo a ingenieros junior."
+      "Desarrollador Fullstack con más de 6 años en React, React Native, Node.js/NestJS y AWS, todo en TypeScript. Actualmente soy Tech Lead en Bolt.",
+      "Fundador y Líder de GDG Quito, donde organizo charlas técnicas y mentoreo a ingenieros junior."
     ],
     "stats": [
       { "number": "6", "label": "++ años", "color": "green" },
@@ -246,58 +242,65 @@
         "color": "green"
       },
       {
+        "degree": "> gcp_associate_cloud_engineer/",
+        "school": "@ Google Cloud",
+        "year": "[2026]",
+        "icon": "Award",
+        "color": "teal"
+      },
+      {
         "degree": "> gcp_cloud_fundamentals/",
         "school": "@ Google",
-        "year": "",
+        "year": "[2024]",
         "icon": "Cloud",
         "color": "teal"
       },
       {
         "degree": "> gcp_networking_security/",
         "school": "@ Google",
-        "year": "",
+        "year": "[2024]",
         "icon": "Shield",
         "color": "teal"
       },
       {
         "degree": "> gcp_data_ml_ai/",
         "school": "@ Google",
-        "year": "",
+        "year": "[2024]",
         "icon": "Database",
         "color": "teal"
       },
       {
         "degree": "> gcp_infrastructure/",
         "school": "@ Google",
-        "year": "",
+        "year": "[2024]",
         "icon": "Server",
         "color": "teal"
       },
       {
         "degree": "> the_nodejs_bible/",
         "school": "@ Udemy",
-        "year": "",
+        "year": "[2023]",
         "icon": "Code",
         "color": "purple"
       },
       {
         "degree": "> git_github_crash_course/",
         "school": "@ Udemy",
-        "year": "",
+        "year": "[2023]",
         "icon": "GitBranch",
         "color": "purple"
       },
       {
         "degree": "> java_foundation/",
         "school": "@ Oracle Academy",
-        "year": "",
+        "year": "[2022]",
         "icon": "Coffee",
         "color": "green"
       },
       {
         "degree": "> ef_set_english_c1/",
         "school": "@ EF",
-        "year": "",
+        "year": "[2021]",
         "icon": "Languages",
         "color": "teal"
       }
@@ -363,24 +366,6 @@
     "resetButton": "$ reset --todo"
   },
 
-  "footer": {
-    "quickLinks": [
-      { "label": "> Sobre mí", "href": "/about" },
-      { "label": "> Habilidades", "href": "/skills" },
-      { "label": "> Experiencia", "href": "/experience" },
-      { "label": "> Proyectos", "href": "/projects" },
-      { "label": "> Educación", "href": "/education" },
-      { "label": "> Charlas", "href": "/talks" },
-      { "label": "> Contacto", "href": "/contact" }
-    ],
-    "connectLinks": [
-      { "label": "> GitHub", "href": "https://github.com/Alan1108" },
-      { "label": "> LinkedIn", "href": "https://linkedin.com/in/alanibm" },
-      { "label": "> Email", "href": "mailto:alan.ibm1108@gmail.com" },
-      { "label": "> Instagram", "href": "https://instagram.com/alanibm" }
-    ]
-  },
-
   "ui": {
     "nav": {
       "openMenu": "Abrir menu",
@@ -389,10 +374,6 @@
     "projects": {
       "viewLive": "Ver Demo",
       "viewCode": "Ver Codigo"
-    },
-    "footer": {
-      "quickLinksTitle": "Enlaces Rápidos",
-      "connectTitle": "Conectar"
     },
     "talks": {
       "viewTalk": "> ver_charla"

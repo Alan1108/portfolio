@@ -1,3 +1,4 @@
+import { Window } from './Window';
 import { useTranslation } from '../context/LanguageContext';
 
 export function Experience() {
@@ -9,20 +10,16 @@ export function Experience() {
       </div>
       <div className="exp-list">
         {data.experience.items.map((exp) => (
-          <div key={`${exp.company}-${exp.date}`} className="exp-card">
-            <div className="exp-header">
-              <div>
-                <div className="exp-role">{exp.role}</div>
-                <div className="exp-company">{exp.company}</div>
-              </div>
-              <span className="exp-date">{exp.date}</span>
+          <Window key={`${exp.company}-${exp.date}`} title={exp.company} meta={exp.date}>
+            <div className="window-body">
+              <div className="exp-role">{exp.role}</div>
+              <ul className="exp-desc">
+                {exp.bullets.map((bullet, i) => (
+                  <li key={i}>{bullet}</li>
+                ))}
+              </ul>
             </div>
-            <ul className="exp-desc">
-              {exp.bullets.map((bullet, i) => (
-                <li key={i}>{bullet}</li>
-              ))}
-            </ul>
-          </div>
+          </Window>
         ))}
       </div>
     </section>
